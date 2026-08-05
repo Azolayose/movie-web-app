@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Details</title>
+    <link rel="stylesheet" href="style2.css">
+    <script src = "about.js" defer></script>
+</head>
+<body>
+    <main>
+    <div style=" position: sticky; top: 0px; background-color: black; width: 110px; padding-left: 17px; height: 30px; padding-top: 2px;border-radius: 10px;"><a href="/index.html" style="color: white; text-decoration: none;"> Back to home</a></div>
+    <div style="display: flex ; margin-top: 40px;">
+    <div style="margin-right: 0px; width: 500px;">
+        <img id = "profile" src="https://filmfare.wwmindia.com/content/2024/oct/joker11727849847.jpg" alt="">
+         <a href="#watch"><button id = "trailerButton" style="margin-top: 10px; height: 55px; width:400px ; border-radius: 5px; background-color: blue; color: white; border: none; cursor: pointer;">Watch Trailer</button></a>
+    </div>
+    <div style="margin-left: 30px;">
+        <h2 id = "movieTitle" style="font-weight: bolder; color: white;text-decoration: underline;"></h2>
+        <h3 style="font-weight: bolder; color: white; display: inline-block; margin-right: 15px;" id = "ratings"></h3><h3 id = "date" style="display: inline-block;font-weight: bolder; color: white; margin-right: 15px;"></h3><h3 id = "duration" style="display: inline-block; font-weight: bolder; color: white;"></h3>
+        <div style="display: flex; justify-content: space-around;font-weight: bolder; color: white;">
+            <h2 id = "genre1"></h2>
+             <h2 id = "genre2">Comedy</h2>
+              <h2 id = "genre3">Sci-Fi</h2>
+        </div>
+        <p id = "aboutTitle" style="font-weight: bolder; color: whitesmoke; font-style: italic;font-size: large; box-shadow: inset 10px 10px 10px rgba(0,0,0,0.5); padding: 10px; border-radius: 10px;"></p>
+        <h3 style="color: white;">Reviews</h3>
+        <div style="display: flex; justify-content: space-between;">
+            <div style="padding-bottom: 0px; padding-top: 20px; padding-left: 0px;"><img id = "reviewImg1" style= "margin-bottom: 0px; padding-bottom: 0px;"> <h3 style="font-weight: bolder; color: white; margin-bottom: 0px; padding-bottom: 0px; margin-top: 0px;" id = "reviewName1">Director</h3></div>
+            <div><p class = "just1" id  = "reviewContent1" >Christopher Nolan</p>
+                <div style="display: grid; grid-template-columns: repeat(2,1fr);">
+                 <p id = "reviewRatings1" style="margin-top: 0px; padding-top: 3px;"></p>
+               <button id = "expandButton1" style="margin-top: 0px;">Read More</button>
+           
+            </div>
+            </div>
+        </div>
+        <div style="display: flex; justify-content: space-between;">
+            <div style="padding-bottom: 0px; padding-top: 20px; padding-left: 0px;"><img  id = "reviewImg2" style= "margin-bottom: 0px; padding-bottom: 0px;"> <h3 style="font-weight: bolder; color: white; margin-bottom: 0px;padding-bottom: 0px; margin-top: 0px;" id = "reviewName2">Writers</h3></div>
+            <div style="padding-left: 20px;"><p class = "just2" id = "reviewContent2" style="padding-left: 20px;" >Jonathan, Nolan</p>
+                <div style="display: grid; grid-template-columns: repeat(2,1fr); padding-left: 10px; ">
+                    <p id = "reviewRatings2" style="margin-top: 0px; padding-top: 3px;"></p>
+                <button id = "expandButton2" style="margin-top: 0px;">Read More</button>
+                
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <h3 style="font-weight: bolder; color: white;" style="font-weight: bolder; color: white;">Overview</h3>
+    <p id = "overview" style="max-width: 700px ;">Master HTML skills used by web developers, email marketers, web writers, and more. <br> Join millions of learners from around the world already learning on Udemy.<br>
+Content Types: HTML Programming, Beginner Tutorials, Web Design Basics and more</p>
+<h3 style="font-weight: bolder; color: white;">Cast</h3>
+<div id = "cast" >
+    <div>
+    <img class = "castImg" src="https://www.malaymail.com/uploads/imported_images/2020/2020-09/jopeel2609.jpg" id = "profile1" alt="">
+    <h3 style="margin-bottom: 3px; font-weight: bolder; color: white;" id = "castName1">TPG zungu</h3>
+    <p style="margin-top: 0px; padding-top: 0px;" id = "castJob1">Director</p>
+    </div>
+    <div>
+    <img class = "castImg" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaPjIkyzvtpLfSe3NCitReILqHHfIir1WU9jpXl1rrGyfZ8l3Y5c0qHac-&s=10" id = "profile2" alt="">
+    <h3 style="margin-bottom: 3px;font-weight: bolder; color: white;" id = "castName2">lwabish jojo</h3>
+    <p style="margin-top: 0px; padding-top: 0px;" id = "castJob2">Starring</p>
+    </div>
+    <div>
+    <img class = "castImg" src="https://miro.medium.com/v2/resize:fit:1066/1*QDv7bIBMPfZvMCvk4Cq-dg.jpeg" id = "profile3" alt="">
+    <h3 style="margin-bottom: 3px;font-weight: bolder; color: white;" id = "castName3">Dr Nel</h3>
+    <p style="margin-top: 0px; padding-top: 0px;" id = "castJob3">Shooter</p>
+    </div>
+    <div>
+    <img class = "castImg" src="https://cdn.hswstatic.com/gif/GettyImages-1390155968.jpg" id = "profile4" alt="">
+    <h3 style="margin-bottom: 3px;font-weight: bolder; color: white; " id = "castName4">Babes wodumo</h3>
+    <p style="margin-top: 0px; padding-top: 0px;" id = "castJob4">IT guy</p>
+    </div>
+    <div>
+    <img class = "castImg" src="https://miro.medium.com/v2/resize:fit:1066/1*QDv7bIBMPfZvMCvk4Cq-dg.jpeg" id = "profile5" alt="">
+    <h3 style="margin-bottom: 3px;font-weight: bolder; color: white;" id = "castName5">Dr Nel</h3>
+    <p style="margin-top: 0px; padding-top: 0px;" id = "castJob5">Shooter</p>
+    </div>
+    <div>
+    <img class = "castImg" src="https://cdn.hswstatic.com/gif/GettyImages-1390155968.jpg" id = "profile6" alt="">
+    <h3 style="margin-bottom: 3px;font-weight: bolder; color: white; " id = "castName6">Babes wodumo</h3>
+    <p style="margin-top: 0px; padding-top: 0px;" id = "castJob6">IT guy</p>
+    </div>
+    
+</div>
+<h3 style="font-weight: bolder; color: white;">Trailer</h3>
+<iframe id = "watch" src="" frameborder="1">Enjoy</iframe>
+</main>
+</body>
+</html>

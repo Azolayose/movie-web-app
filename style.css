@@ -1,0 +1,404 @@
+footer{
+    display: flex;
+    justify-content: space-around;
+   background-color:  #1E293B;
+   margin-top: 35px;
+   border-radius: 20px;
+   box-shadow: inset 10px 10px 10px;
+}
+
+#logoLink{
+    text-decoration: none;
+    border: none;
+    margin-right: 0px;
+    padding-right: 0px;
+}
+#logoLabel{
+    font-size: x-large;
+    margin-left: 5px;
+    
+}
+.logoDiv{
+    display: flex;
+}
+#mode{
+    padding: 0;
+    top: 5px;
+    left: 5px;
+    position: absolute;
+    width: 20px;
+    height: 20px;
+}
+#logoButton:hover{
+    transform: skewY(20deg);
+}
+#logoButton:active{
+    background-color: #0F172A;
+    transition: background-color 0.15s;
+}
+#logoButton{
+    margin-top: 0px;
+    padding: 0px;
+     position: relative;
+     background-color:  white;
+     height: 30px;
+     width:30px ;
+     border-radius: 15px;
+}
+#logo:hover{
+    width: 50px;
+    height: 50px;
+}
+#logo{
+
+    width: 40px;
+    height: 40px;
+    margin-top: 0px;
+    padding-top: 0px;
+    padding-bottom: 15px;
+     margin-right: 0px;
+     padding-right: 0px;
+}
+main{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    position: sticky;
+    text-align: center;
+    padding-top: 17px;
+    height: 50px;
+    top: 0px;
+    background-color:  #0F172A;
+    border-radius: 25px;
+    box-shadow: 10px 10px 10px ;
+    z-index: 1;
+}
+#smallDiv{
+    display: flex;
+    justify-content: space-between;
+    font-size: x-small;
+}
+#content{
+    padding-left: 20px;
+}
+
+input{
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: #94A3B8;
+}
+#search{
+    height: 33px;
+    border-radius: 3px;
+    margin-left: -2px;
+    color: white;
+    background-color: #2563EB;
+    border: none;
+    cursor: pointer;
+    width: 65px;
+}
+#search:hover{
+    background-color: #6a97f7;
+}
+#search:active{
+    background-color: #0F172A;
+}
+body{
+   
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+
+}
+button{
+    background-color: #2563EB;
+    height: 35px;
+    width: 100px;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+h1,h3,h4{
+    color: #F8FAFC;
+}
+#ratings{
+    display: flex;
+    margin-left: 10px;
+    margin-right: 10px;
+    justify-content: space-between;
+}
+#card{
+     background-color:  #1E293B;
+     width: 180px;
+     border-radius: 10px;
+     margin-right: 10px;
+     margin-bottom: 10px;
+      box-shadow: 10px 10px 10px ;
+}
+
+.main #card:hover{
+ width: 210px;
+  box-shadow: 10px 10px 10px rgb(16, 5, 128);
+}
+.card1{
+    transform:skewY(5deg)
+}
+.card5{
+   transform:skewY(5deg)
+}
+.card2{
+    transform:skewY(5deg)
+}
+.card3{
+     transform:skewY(5deg)
+}
+.card4{
+     transform:skewY(5deg)
+      
+}
+p{
+    color:  #94A3B8;
+}
+a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+a:hover{
+    color: blue;
+    border-bottom: 2px solid blue;
+    margin-bottom: 15px;
+}
+a:active{
+   color: black;
+   border-bottom: 2px solid blue;
+}
+button:hover{
+  background-color: #6491f1;
+}
+.main button:active{
+    background-color: black;
+}
+h4{
+    font-weight: 100;
+}
+#biggerDiv{
+    max-width: 1000px;
+   background-color:  #182543;
+   padding-bottom:20px ;
+   padding-left:20px ;
+   padding-right: 20px;
+   border-radius: 10px;
+   padding-top: 11px;
+}
+
+#title1,#title2,#title3,#title4,#title5{
+    font-weight: 300;
+    text-align: start;
+    padding-top: 40px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 10px;
+}
+#ratings{
+    margin-top: 0px;
+}
+#bottomLogo{
+    width:50px;
+    height: 50px;
+    
+}
+#bottomDiv{
+    display: flex;
+    text-align: center;
+}
+.logo1{
+    padding-right: 20px;
+}
+.expandedBody{
+    background-color: white;
+    color: #0F172A;
+}
+.expandedCards{
+    background-color: rgb(180, 179, 179);
+    color: #0F172A;
+}
+.expandedNav{
+    background-color:  rgb(180, 179, 179);
+    color: #0F172A;
+}
+.expandedNav:hover{
+    color: white;
+    text-decoration: underline black;
+}
+.expandedBody button{
+    background-color: #3a3c3f;
+    color: white;
+}
+.suggestionButton button:hover{
+    color: #8a8d94;
+
+}
+.suggestionButton{
+    background-color: #94A3B8;
+   margin-top: 30px;
+   padding-left: 10px;
+   width:fit-content;
+   border-radius: 10px;
+}
+img{
+    width: 173px;
+    padding-top: 10px;
+    border-radius: 20px;
+    height: 170px;
+    margin-bottom: 0px;
+}
+
+
+/* ===========================
+        TABLETS
+=========================== */
+
+@media (max-width: 992px){
+
+    #biggerDiv{
+        max-width:100%;
+        padding:15px;
+    }
+
+    main{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        height:auto;
+        padding:15px;
+        gap:15px;
+    }
+
+    footer{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:30px;
+    }
+
+}
+/* ===========================
+        PHONES
+=========================== */
+
+@media (max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+    #content{
+
+        padding-left:0;
+        text-align:center;
+
+    }
+
+    #content h1{
+
+        font-size:2rem;
+
+    }
+
+    #content p{
+
+        font-size:14px;
+
+    }
+
+    input{
+
+        width:90%;
+
+        margin-bottom:10px;
+
+    }
+
+    #search{
+
+        width:90%;
+
+        margin-left:0;
+
+    }
+
+    #card{
+
+        width:90%;
+
+        max-width:300px;
+
+    }
+
+    img{
+
+        width:95%;
+        height:auto;
+
+    }
+
+    #ratings{
+
+        justify-content:space-around;
+
+    }
+
+    footer{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+    #bottomDiv{
+
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+
+    }
+
+}
+/* ===========================
+        SMALL PHONES
+=========================== */
+
+@media (max-width:480px){
+
+    h1{
+
+        font-size:1.6rem;
+
+    }
+
+    #logoLabel{
+
+        font-size:20px;
+
+    }
+
+    button{
+
+        width:100%;
+
+    }
+
+}

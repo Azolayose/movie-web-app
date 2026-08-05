@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!--https://rxc9z0v5-5500.inc1.devtunnels.ms/-->
+    <title>ayMovie</title>
+    <link rel="stylesheet" href="style.css">
+    <script src = "main.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id = "biggerDiv">
+  <nav>
+    <div class = "logoDiv"><a id = "logoLink" href="https://rxc9z0v5-5500.inc1.devtunnels.ms/"><img id = "logo" src="logos/director.png" alt="Logo"></a><label id = "logoLabel" for="a" style="color: white;">Movie<span style="color: blue;">Hub</span></label></div>
+    <a href="#home">Home</a>
+     <a href="#popular">Popular</a>
+      <a href="#topRated">Top Rated</a>
+       
+        <button id = "logoButton"><img id = "mode" src="logos/user-interface.png" alt=""></button>
+  </nav>
+  <div style="display: flex;justify-content: space-between;">
+  <div id = "content" >
+    <h1 id = "home" >Discover Your <br> <span style="color: blue;"> Next Favorite Movie</span></h1>
+    <p>Search thousand of movies, ratings and trailers</p>
+    <input id = "input" type="text" placeholder ="Search for movies..."><a id = "yose" href=""><button id = "search" type="button">search</button></a>
+  </div>
+    <div class = "suggestionButton" style="display: inline-block; padding-right: 50px;">
+        <h3 style="text-decoration: underline; color: black;">Suggestions</h3>
+        <a id = "suggestions1Link" href=""><button id = "suggestions1" style="display: block; width:fit-content ;  background-color: #94A3B8;"></button></a>
+        <a id = "suggestions2Link" href=""><button id = "suggestions2" style="display: block; width:fit-content;background-color: #94A3B8; "></button></a>
+        <a id = "suggestions3Link" href=""><button id = "suggestions3" style="display: block; width:fit-content;background-color: #94A3B8;"></button></a>
+    </div>
+  </div>
+
+    <div id = "smallDiv">
+        <h3 id = "popular">Popular Movies</h3>
+        <h4>Enjoy</h4>
+    </div>
+      <main class = "main">
+    <div id = "card"> <!--card-->
+        <img id = "popularImg1" src= "" alt="">
+        <h3 id = "title1">Titlee</h3>
+        <div id = "ratings">
+            <h4 id = "ratings0">4/5</h4>
+            <h4 id = "year0">2026</h4>
+        </div>
+        <a id = "cardOne" href=""><button>View Details</button></a>
+    </div>
+    <div  id = "card"> <!--card-->
+        <img id = "popularImg2" src="" alt="">
+        <h3 id = "title2">Title</h3>
+        <div id = "ratings">
+            <h4 id = "ratings1">4/5</h4>
+            <h4 id = "year1">2026</h4>
+        </div>
+        <a id = "cardTwo" href=""><button>View Details</button></a>
+    </div>
+    <div  id = "card"> <!--card-->
+        <img id = "popularImg3" src="" alt="">
+        <h3 id = "title3">Title</h3>
+        <div id = "ratings">
+            <h4 id = "ratings2">4/5</h4>
+            <h4 id = "year2">2026</h4>
+        </div>
+        <a id = "cardThree" href=""><button>View Details</button></a>
+    </div>
+    <div  id = "card"> <!--card-->
+        <img id = "popularImg4" src="" alt="">
+        <h3 id = "title4">Title</h3>
+        <div id = "ratings">
+            <h4 id = "ratings3">4/5</h4>
+            <h4 id = "year3">2026</h4>
+        </div>
+        <a id = "cardFour" href=""><button>View Details</button></a>
+    </div>
+    <div  id = "card"> <!--card-->
+        <img id = "popularImg5" src="" alt="">
+        <h3 id = "title5">Title</h3>
+        <div id = "ratings">
+            <h4 id = "ratings4">4/5</h4>
+            <h4 id = "year4">2026</h4>
+        </div>
+        <a id = "cardFive" href=""><button>View Details</button></a>
+    </div>
+  </main>
+
+    <div id = "smallDiv">
+        <h3 id = "topRated">Top Rated</h3>
+        <h4>Enjoy</h4>
+        </div>
+       <main>
+    <div class = "card1" id = "card"> <!--card-->
+        <img id = "topRatedImg1" src="https://image.tmdb.org/t/p/w500//sr1Yoj6XLPTWYcbDoBy67xivW4I.jpg" alt="">
+        <h3 id = "TopRatedTitle1" style="font-weight: 200;">Title</h3>
+        <div id = "ratings">
+            <h4 id = "TopRatedRatings1">⭐4/5</h4>
+            <h4 id = "TopRatedYear1">2026</h4>
+        </div>
+    </div>
+     <div class = "card2" id = "card"> <!--card-->
+        <img id = "topRatedImg2" src="https://image.tmdb.org/t/p/w500//tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg" alt="">
+        <h3 id = "TopRatedTitle2" style="font-weight: 200;">Title</h3>
+        <div id = "ratings">
+            <h4 id = "TopRatedRatings2">⭐4/5</h4>
+            <h4 id = "TopRatedYear2">2026</h4>
+        </div>
+    </div>
+     <div class = "card3" id = "card"> <!--card-->
+        <img id = "topRatedImg3" src="https://image.tmdb.org/t/p/w500//9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg" alt="">
+        <h3 id = "TopRatedTitle3" style="font-weight: 200;">Title</h3>
+        <div id = "ratings">
+            <h4 id = "TopRatedRatings3">⭐4/5</h4>
+            <h4 id = "TopRatedYear3">2026</h4>
+        </div>
+    </div>
+     <div class = "card4" id = "card"> <!--card-->
+        <img id = "topRatedImg4" src="https://image.tmdb.org/t/p/w500//zm0KAbOjlt9eR5y7vDiL2dEOwMl.jpg" alt="">
+        <h3 id = "TopRatedTitle4" style="font-weight: 200;">Title</h3>
+        <div id = "ratings">
+            <h4 id = "TopRatedRatings4">⭐4/5</h4>
+            <h4 id = "TopRatedYear4">2026</h4>
+        </div>
+    </div>
+     <div class = "card5" id = "card"> <!--card-->
+        <img id = "topRatedImg5" src="https://image.tmdb.org/t/p/w500//3bhkrj58Vtu7enYsRolD1fZdja1.jpg" alt="">
+        <h3 id = "TopRatedTitle5" style="font-weight: 200;">Title</h3>
+        <div id = "ratings">
+            <h4 id = "TopRatedRatings5">⭐4/5</h4>
+            <h4 id = "TopRatedYear5">2026</h4>
+        </div>
+    </div>
+  </main>
+
+  <footer>
+    <div id = "bottomDiv"><!--card-->
+        <img class = "logo1"id = "bottomLogo" src="logos/clapperboard-solid-full.svg" alt="">
+        <div>
+            <h3>Thousands of Movies</h3>
+            <p>Explore a vast collection <br> of movies from around <br> the world</p>
+        </div>
+    </div>
+    <div id = "bottomDiv"><!--card-->
+        <img id = "bottomLogo" src="logos/circle-play-regular-full.svg" alt="">
+        <div>
+            <h3>Find Trailers</h3>
+            <p>Watch official trailers and <br> get a preview before you <br> decide</p>
+        </div>
+    </div>
+    <div id = "bottomDiv"><!--card-->
+        <img id = "bottomLogo" src="logos/circle-info-solid-full.svg" alt="">
+        <div>
+            <h3>Detailed information</h3>
+            <p>Get all the details about your <br> favorite movies, cast, ratings <br> and more</p>
+        </div>
+    </div>
+  </footer>
+  </div>
+</body>
+</html>
