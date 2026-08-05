@@ -56,7 +56,7 @@ function date1(value){
    year1.textContent = value.results[0].release_date;
 }
 function getId1(value) {
-   const url1 = "/about.html?id=";
+   const url1 = "about.html?id=";
    const oneCard = document.getElementById("cardOne");
    const full = value.results[0].id;
    const fullOne = url1+full;
@@ -77,7 +77,7 @@ function date2(value){
    year1.textContent = value.results[1].release_date;
 }
 function getId2(value) {
-    const url1 = "/about.html?id=";
+    const url1 = "about.html?id=";
    const oneCard = document.getElementById("cardTwo");
    const full = value.results[1].id;
    const fullOne = url1+full;
@@ -98,7 +98,7 @@ function date3(value){
    year1.textContent = value.results[2].release_date;
 }
 function getId3(value) {
-    const url1 = "/about.html?id=";
+    const url1 = "about.html?id=";
    const oneCard = document.getElementById("cardThree");
    const full = value.results[2].id;
    const fullOne = url1+full;
@@ -120,7 +120,7 @@ function date4(value){
    year1.textContent = value.results[3].release_date;
 }
 function getId4(value) {
-    const url1 = "/about.html?id=";
+    const url1 = "about.html?id=";
    const oneCard = document.getElementById("cardFour");
    const full = value.results[3].id;
    const fullOne = url1+full;
@@ -141,7 +141,7 @@ function date5(value){
    year1.textContent = value.results[4].release_date;
 }
 function getId5(value) {
-    const url1 = "/about.html?id=";
+    const url1 = "about.html?id=";
    const oneCard = document.getElementById("cardFive");
    const full = value.results[4].id;
    const fullOne = url1+full;
@@ -335,7 +335,7 @@ async function apiFetcher2 () {
    
        const movieId = value.results[0].id;
        const yha = document.getElementById("yose");
-       const url1 = "/about.html?id=";
+       const url1 = "about.html?id=";
        const url2 = url1+value.results[0].id;
          yha.href = url2;
     //  console.log(movieId);
